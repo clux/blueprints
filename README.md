@@ -2,8 +2,14 @@
 
 personal stash of stuff from my overengineered factorio base.
 
+## 2.1
+
 - Fulgora Q2/Q3 Train Science Island :: [blueprints](https://github.com/clux/blueprints/tree/main/fulgora#train-island-64) :: [v6 base video](https://www.youtube.com/watch?v=5V_Kv4d9MoE) + [v6 advanced video](https://www.youtube.com/watch?v=poFNbRx1Cro)
 - Fulgora Q2 Train Science Island :: [blueprints](https://github.com/clux/blueprints/tree/main/fulgora) :: [v3 video](https://www.youtube.com/watch?v=NC3HJzfywt4) + [v5 video](https://www.youtube.com/watch?v=0-6bzSRd308)
+- 砕氷鷹 / Recipe Switching Transport Ship :: [blueprints](https://github.com/clux/blueprints/tree/main/ships)
+
+## 2.0
+
 - Gleba Science Blade :: [blueprints and benchmarks](./gleba/#readme) :: [video](https://www.youtube.com/watch?v=7nK6PrSScFc)
 - Tungsten Train Upcycler :: [blueprints and benchmarks](./tungsten-train-upcycler#readme)
 - 火鷲 / Hiwashi Promethean Ship :: [blueprints](https://github.com/clux/blueprints/tree/main/promethean) :: [video](https://www.youtube.com/watch?v=NU-C7koOvI8)
