@@ -1,0 +1,3 @@
+scripts/*.csv
+scripts/*.png
+scripts/*/*
