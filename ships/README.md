@@ -22,9 +22,10 @@
 - 4 tiles chunk aligned.
 - 69-73 hatches. Sufficient for science only at roughly 700k items.
 
-## Stationay Buffer Platforms
+## Stationary Buffer Platforms
 [blueprint](./buffer-platforms-1.txt).
 
-Self-sufficient stationary platforms. All 4 tiles chunk aligned.
-Not necessarily good.
-Use if you need faster loading with less silos, otherwise you spend double on cargo-pod costs for doing extra export hops.
+Self-sufficient stationary platforms. Not necessarily helpful in terms of performance..
+
+- 4 tiles chunk aligned.
+- Use if you need faster loading with less silos, otherwise you spend double on cargo-pod costs for doing extra export hops.
