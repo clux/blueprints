@@ -6,7 +6,7 @@ personal stash of stuff from my overengineered factorio base.
 
 - Fulgora Q2/Q3 Train Science Island :: [blueprints](https://github.com/clux/blueprints/tree/main/fulgora#train-island-64) :: [v6 base video](https://www.youtube.com/watch?v=5V_Kv4d9MoE) + [v6 advanced video](https://www.youtube.com/watch?v=poFNbRx1Cro)
 - Fulgora Q2 Train Science Island :: [blueprints](https://github.com/clux/blueprints/tree/main/fulgora) :: [v3 video](https://www.youtube.com/watch?v=NC3HJzfywt4) + [v5 video](https://www.youtube.com/watch?v=0-6bzSRd308)
-- 砕氷鷹 / Recipe Switching Transport Ship :: [blueprints](https://github.com/clux/blueprints/tree/main/ships) :: [video](https://www.youtube.com/watch?v=uj6DcmEwYEg)
+- Planetary Logistics / Ships / Platforms :: [blueprints](https://github.com/clux/blueprints/tree/main/ships) :: [recipe switching video](https://www.youtube.com/watch?v=uj6DcmEwYEg)
 
 ## 2.0
 
