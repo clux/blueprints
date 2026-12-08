@@ -1,7 +1,7 @@
 # Ships for 2.1
 
 ## Ice Breaking Falcons for Aquilo
-Via [blueprint](./icebreaker-8.txt) via **[video](https://www.youtube.com/watch?v=uj6DcmEwYEg)**.
+[blueprint](./icebreaker-8.txt) + **[video](https://www.youtube.com/watch?v=uj6DcmEwYEg)**.
 
 ### Recipe Changing Aquilo Transport Ship :: 砕氷鷹 / saihyoutaka
 
